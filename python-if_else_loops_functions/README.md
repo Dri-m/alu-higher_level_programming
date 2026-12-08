@@ -8,3 +8,4 @@ Python exercises on conditions, loops and functions.
 - `1-last_digit.py`: prints the last digit of a random number and compares it to 5 and 0.
 - `2-print_alphabet.py`: prints the lowercase ASCII alphabet without a trailing new line.
 - `3-print_alphabt.py`: prints the lowercase ASCII alphabet without `e` and `q`, without a trailing new line.
+- `4-print_hexa.py`: prints the numbers from 0 to 98 in decimal and hexadecimal.
