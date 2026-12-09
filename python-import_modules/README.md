@@ -5,3 +5,4 @@ Python exercises on importing modules.
 ## Files
 
 - `0-add.py`: imports the add function from add_0.py and prints 1 + 2 = 3.
+- `1-calculation.py`: imports the functions from calculator_1.py and prints the result of four operations on 10 and 5.
