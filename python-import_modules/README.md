@@ -8,3 +8,4 @@ Python exercises on importing modules.
 - `1-calculation.py`: imports the functions from calculator_1.py and prints the result of four operations on 10 and 5.
 - `2-args.py`: prints the number of arguments and the list of its arguments.
 - `3-infinite_add.py`: prints the result of the addition of all arguments.
+- `4-hidden_discovery.py`: prints all the names defined by the compiled module hidden_4.pyc, in alphabetical order.
