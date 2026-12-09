@@ -16,7 +16,7 @@ Python exercises on conditions, loops and functions.
 - `9-print_last_digit.py`: prints the last digit of a number and returns it.
 - `10-add.py`: adds two integers and returns the result.
 - `11-pow.py`: computes `a` to the power of `b` and returns the value.
-12-fizzbuzz.py: prints the numbers from 1 to 100 with Fizz, Buzz and FizzBuzz.
-100-print_tebahpla.py: prints the ASCII alphabet in reverse order, alternating lowercase and uppercase.
-101-remove_char_at.py: creates a copy of a string, removing the character at position n.
-102-magic_calculation.py: does the same as a given Python bytecode.
+- `12-fizzbuzz.py`: prints the numbers from 1 to 100 with Fizz, Buzz and FizzBuzz.
+- `100-print_tebahpla.py`: prints the ASCII alphabet in reverse order, alternating lowercase and uppercase.
+- `101-remove_char_at.py`: creates a copy of a string, removing the character at position n.
+- `102-magic_calculation.py`: does the same as a given Python bytecode.
