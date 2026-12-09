@@ -16,3 +16,4 @@ Python exercises on conditions, loops and functions.
 - `9-print_last_digit.py`: prints the last digit of a number and returns it.
 - `10-add.py`: adds two integers and returns the result.
 - `11-pow.py`: computes `a` to the power of `b` and returns the value.
+12-fizzbuzz.py: prints the numbers from 1 to 100 with Fizz, Buzz and FizzBuzz.
