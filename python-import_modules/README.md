@@ -12,3 +12,4 @@ Python exercises on importing modules.
 - `5-variable_load.py`: imports the variable a from variable_load_5.py and prints its value.
 - `100-my_calculator.py`: imports the functions from calculator_1.py and handles basic operations given as arguments.
 - `101-easy_print.py`: prints #pythoniscool without using print, eval, open or import sys.
+- `102-magic_calculation.py`: does the same as a given Python bytecode, importing add and sub from magic_calculation_102.py.
