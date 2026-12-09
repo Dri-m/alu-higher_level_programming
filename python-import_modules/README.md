@@ -11,3 +11,4 @@ Python exercises on importing modules.
 - `4-hidden_discovery.py`: prints all the names defined by the compiled module hidden_4.pyc, in alphabetical order.
 - `5-variable_load.py`: imports the variable a from variable_load_5.py and prints its value.
 - `100-my_calculator.py`: imports the functions from calculator_1.py and handles basic operations given as arguments.
+- `101-easy_print.py`: prints #pythoniscool without using print, eval, open or import sys.
