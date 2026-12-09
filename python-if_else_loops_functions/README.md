@@ -10,3 +10,4 @@ Python exercises on conditions, loops and functions.
 - `3-print_alphabt.py`: prints the lowercase ASCII alphabet without `e` and `q`, without a trailing new line.
 - `4-print_hexa.py`: prints the numbers from 0 to 98 in decimal and hexadecimal.
 - `5-print_comb2.py`: prints the numbers from 00 to 99, separated by a comma and a space.
+- `6-print_comb3.py`: prints all different combinations of two digits, in ascending order.
