@@ -14,3 +14,4 @@ Python exercises on conditions, loops and functions.
 - `7-islower.py`: checks for a lowercase character.
 - `8-uppercase.py`: prints a string in uppercase followed by a new line.
 - `9-print_last_digit.py`: prints the last digit of a number and returns it.
+- `10-add.py`: adds two integers and returns the result.
