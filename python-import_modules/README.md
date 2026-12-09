@@ -6,3 +6,4 @@ Python exercises on importing modules.
 
 - `0-add.py`: imports the add function from add_0.py and prints 1 + 2 = 3.
 - `1-calculation.py`: imports the functions from calculator_1.py and prints the result of four operations on 10 and 5.
+- `2-args.py`: prints the number of arguments and the list of its arguments.
