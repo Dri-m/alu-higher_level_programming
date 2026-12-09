@@ -12,3 +12,4 @@ Python exercises on conditions, loops and functions.
 - `5-print_comb2.py`: prints the numbers from 00 to 99, separated by a comma and a space.
 - `6-print_comb3.py`: prints all different combinations of two digits, in ascending order.
 - `7-islower.py`: checks for a lowercase character.
+- `8-uppercase.py`: prints a string in uppercase followed by a new line.
