@@ -9,3 +9,4 @@ Python exercises on importing modules.
 - `2-args.py`: prints the number of arguments and the list of its arguments.
 - `3-infinite_add.py`: prints the result of the addition of all arguments.
 - `4-hidden_discovery.py`: prints all the names defined by the compiled module hidden_4.pyc, in alphabetical order.
+- `5-variable_load.py`: imports the variable a from variable_load_5.py and prints its value.
