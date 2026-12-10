@@ -16,3 +16,4 @@ Python exercises on sets, dictionaries, matrices and other data structures.
 - `9-multiply_by_2.py`: returns a new dictionary with all values multiplied by 2.
 - `10-best_score.py`: returns a key with the biggest integer value.
 - `11-multiply_list_map.py`: returns a list with all values multiplied by a number, using `map`.
+- `12-roman_to_int.py`: converts a Roman numeral to an integer.
